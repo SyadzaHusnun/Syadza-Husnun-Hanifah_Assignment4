@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_66572a3c85667bb12f22a7fed44f852b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_66572a3c85667bb12f22a7fed44f852b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_66572a3c85667bb12f22a7fed44f852b = L.map(
+                "map_66572a3c85667bb12f22a7fed44f852b",
+                {
+                    center: [7.385111111111101, 3.891166666666664],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_24ebbf82dd3b3c20bc0c05dff3c8b773 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_24ebbf82dd3b3c20bc0c05dff3c8b773.addTo(map_66572a3c85667bb12f22a7fed44f852b);
+        
+    
+            var marker_7ac84d85bfb8ab0087c894839d817ec6 = L.marker(
+                [7.40722222222221, 3.89472222222222],
+                {
+}
+            ).addTo(map_66572a3c85667bb12f22a7fed44f852b);
+        
+    
+            var icon_814ba7f85912bfbaee983023bdf94853 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cd609a102703f346f3fc09c415ebb43e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e2832e5658dca69593085ff6d605dfc9 = $(`<div id="html_e2832e5658dca69593085ff6d605dfc9" style="width: 100.0%; height: 100.0%;">     <div style="width: 200px;">         <h4>Informasi Detail Resiko Banjir Pluvial</h4>         <b>Tingkat Risiko :</b> Very_High<br>         <b>Curah Hujan :</b> 101.51561643835623 mm<br>         <b>Kemiringan Lereng :</b> 82.8972625732421<br>         <b>Drainase :</b> 227.4617<br>         <b>TWI :</b> -9.57814502716064     </div>     </div>`)[0];
+                popup_cd609a102703f346f3fc09c415ebb43e.setContent(html_e2832e5658dca69593085ff6d605dfc9);
+            
+        
+
+        marker_7ac84d85bfb8ab0087c894839d817ec6.bindPopup(popup_cd609a102703f346f3fc09c415ebb43e)
+        ;
+
+        
+    
+    
+            marker_7ac84d85bfb8ab0087c894839d817ec6.bindTooltip(
+                `<div>
+                     Klik untuk info: Very_High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7ac84d85bfb8ab0087c894839d817ec6.setIcon(icon_814ba7f85912bfbaee983023bdf94853);
+            
+    
+            var marker_af8dd724184c579f5717ba470f33b2e4 = L.marker(
+                [7.38805555555555, 3.895],
+                {
+}
+            ).addTo(map_66572a3c85667bb12f22a7fed44f852b);
+        
+    
+            var icon_2d9906a007d418ea7fcbf621d161d70a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_220d9162010f4f854578ad136d1c7593 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_32ae18a724be17f4819d908ad9110043 = $(`<div id="html_32ae18a724be17f4819d908ad9110043" style="width: 100.0%; height: 100.0%;">     <div style="width: 200px;">         <h4>Informasi Detail Resiko Banjir Pluvial</h4>         <b>Tingkat Risiko :</b> Very_High<br>         <b>Curah Hujan :</b> 101.51561643835623 mm<br>         <b>Kemiringan Lereng :</b> 81.4298934936523<br>         <b>Drainase :</b> 227.467<br>         <b>TWI :</b> -9.38798999786377     </div>     </div>`)[0];
+                popup_220d9162010f4f854578ad136d1c7593.setContent(html_32ae18a724be17f4819d908ad9110043);
+            
+        
+
+        marker_af8dd724184c579f5717ba470f33b2e4.bindPopup(popup_220d9162010f4f854578ad136d1c7593)
+        ;
+
+        
+    
+    
+            marker_af8dd724184c579f5717ba470f33b2e4.bindTooltip(
+                `<div>
+                     Klik untuk info: Very_High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_af8dd724184c579f5717ba470f33b2e4.setIcon(icon_2d9906a007d418ea7fcbf621d161d70a);
+            
+    
+            var marker_1702eba47decad1b96bdccee4ebfda5f = L.marker(
+                [7.38305555555555, 3.89916666666666],
+                {
+}
+            ).addTo(map_66572a3c85667bb12f22a7fed44f852b);
+        
+    
+            var icon_13358e00cca9940246460d3ed7780cb5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8b2728bcab6fd2c1014ee9bc4bcdbbed = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ef964898a72a41953b37bb5c0631fbc2 = $(`<div id="html_ef964898a72a41953b37bb5c0631fbc2" style="width: 100.0%; height: 100.0%;">     <div style="width: 200px;">         <h4>Informasi Detail Resiko Banjir Pluvial</h4>         <b>Tingkat Risiko :</b> Very_High<br>         <b>Curah Hujan :</b> 101.51561643835623 mm<br>         <b>Kemiringan Lereng :</b> 80.3422546386718<br>         <b>Drainase :</b> 230.5479<br>         <b>TWI :</b> -8.16786098480224     </div>     </div>`)[0];
+                popup_8b2728bcab6fd2c1014ee9bc4bcdbbed.setContent(html_ef964898a72a41953b37bb5c0631fbc2);
+            
+        
+
+        marker_1702eba47decad1b96bdccee4ebfda5f.bindPopup(popup_8b2728bcab6fd2c1014ee9bc4bcdbbed)
+        ;
+
+        
+    
+    
+            marker_1702eba47decad1b96bdccee4ebfda5f.bindTooltip(
+                `<div>
+                     Klik untuk info: Very_High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1702eba47decad1b96bdccee4ebfda5f.setIcon(icon_13358e00cca9940246460d3ed7780cb5);
+            
+    
+            var marker_0182709c707fee23a2e63c7f2572b5f3 = L.marker(
+                [7.34638888888888, 3.91333333333333],
+                {
+}
+            ).addTo(map_66572a3c85667bb12f22a7fed44f852b);
+        
+    
+            var icon_aec4a13e20b2e1fbd57101f4cdaca510 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e656df7c9eb71a555dc1e9fea65b32ad = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c03c8ef2f2064dd6763ab9bc426372d0 = $(`<div id="html_c03c8ef2f2064dd6763ab9bc426372d0" style="width: 100.0%; height: 100.0%;">     <div style="width: 200px;">         <h4>Informasi Detail Resiko Banjir Pluvial</h4>         <b>Tingkat Risiko :</b> Very_High<br>         <b>Curah Hujan :</b> 101.51561643835623 mm<br>         <b>Kemiringan Lereng :</b> 80.143325805664<br>         <b>Drainase :</b> 227.0333<br>         <b>TWI :</b> -8.84021949768066     </div>     </div>`)[0];
+                popup_e656df7c9eb71a555dc1e9fea65b32ad.setContent(html_c03c8ef2f2064dd6763ab9bc426372d0);
+            
+        
+
+        marker_0182709c707fee23a2e63c7f2572b5f3.bindPopup(popup_e656df7c9eb71a555dc1e9fea65b32ad)
+        ;
+
+        
+    
+    
+            marker_0182709c707fee23a2e63c7f2572b5f3.bindTooltip(
+                `<div>
+                     Klik untuk info: Very_High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0182709c707fee23a2e63c7f2572b5f3.setIcon(icon_aec4a13e20b2e1fbd57101f4cdaca510);
+            
+    
+            var marker_5f3deca6ed33705fa3ba9cf516e74a25 = L.marker(
+                [7.40083333333332, 3.85361111111111],
+                {
+}
+            ).addTo(map_66572a3c85667bb12f22a7fed44f852b);
+        
+    
+            var icon_671a0ecfb7e650eb4812304cd2576eee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_52142d1abd3380c98b0bd66018d21bd2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fcc90e968c10971e48bb798ee320757f = $(`<div id="html_fcc90e968c10971e48bb798ee320757f" style="width: 100.0%; height: 100.0%;">     <div style="width: 200px;">         <h4>Informasi Detail Resiko Banjir Pluvial</h4>         <b>Tingkat Risiko :</b> Very_High<br>         <b>Curah Hujan :</b> 101.51561643835623 mm<br>         <b>Kemiringan Lereng :</b> 79.6794891357421<br>         <b>Drainase :</b> 227.4617<br>         <b>TWI :</b> -9.19873619079589     </div>     </div>`)[0];
+                popup_52142d1abd3380c98b0bd66018d21bd2.setContent(html_fcc90e968c10971e48bb798ee320757f);
+            
+        
+
+        marker_5f3deca6ed33705fa3ba9cf516e74a25.bindPopup(popup_52142d1abd3380c98b0bd66018d21bd2)
+        ;
+
+        
+    
+    
+            marker_5f3deca6ed33705fa3ba9cf516e74a25.bindTooltip(
+                `<div>
+                     Klik untuk info: Very_High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5f3deca6ed33705fa3ba9cf516e74a25.setIcon(icon_671a0ecfb7e650eb4812304cd2576eee);
+            
+</script>
+</html>
